@@ -1,0 +1,3 @@
+{
+  "detail": "Registration failed: (sqlite3.OperationalError) no such column: users.department\n[SQL: SELECT users.id AS users_id, users.full_name AS users_full_name, users.email AS users_email, users.hashed_password AS users_hashed_password, users.role AS users_role, users.department AS users_department, users.is_active AS users_is_active \nFROM users \nWHERE users.email = ?\n LIMIT ? OFFSET ?]\n[parameters: ('paridadhiraj20@gmail.com', 1, 0)]\n(Background on this error at: https://sqlalche.me/e/20/e3q8)"
+}
